@@ -1,0 +1,126 @@
+{
+  "label": "Case 03",
+  "name": "Media",
+  "summary": "synthetic credibility",
+  "accent": [94, 227, 197],
+  "accentAlt": [177, 246, 231],
+  "view": {
+    "rotX": -0.28,
+    "rotY": 0.16,
+    "centerXFactor": 0,
+    "centerYFactor": 0
+  },
+  "intro": "A single synthetic image orbits inside the cube while five surrounding nodes hold space for later literacy cues about verification, circulation, and trust.",
+  "failure": "Synthetic credibility. The image can circulate as believable before its status, origin, or method of generation is questioned.",
+  "significance": "The issue is not only whether a media object is fake, but how quickly visual coherence becomes social authority.",
+  "action": "For now, read this case as a staging area: one image, five silent markers, and an interface preparing for a forensic literacy layer.",
+  "question": "How does one circulating image gather authority before its context is explained?",
+  "chips": ["image panel", "orbit nodes", "pending cues"],
+  "anatomy": {
+    "input": "A synthetic image enters the cube as a media object ready to circulate.",
+    "output": "The image remains central while five surrounding nodes reserve space for later forensic and literacy signals.",
+    "failure": "The interface shows how a media object can feel complete before interpretation tools are attached to it.",
+    "social": "Believability often arrives before explanation. Viewers meet the image first and the verification apparatus second.",
+    "action": "Treat the current nodes as placeholders for the questions a viewer should eventually ask around source, context, and circulation.",
+    "stage": "Inside the cube, one image panel orbits with five silent nodes arranged around it."
+  },
+  "leftInfo": {
+    "inputs": [
+      "A commercial fashion campaign image published as a Guess advertisement in the August 2025 issue of American Vogue, featuring AI-generated models created by Seraphinne Vallora. Public reporting identified the synthetic figures as Vivienne and Anastasia."
+    ],
+    "outputSummary": "A polished fashion image that circulated with the visual authority of editorial photography and the institutional authority of Vogue, even though the “models” themselves did not exist. Public coverage also showed the campaign deployed beyond the magazine, including storefront display.",
+    "outputImages": [
+      {
+        "src": "assets/cases/media/case-03-image.jpg",
+        "alt": "Synthetic fashion image used in the current case.",
+        "caption": "Current case image 01."
+      },
+      {
+        "src": "assets/cases/media/case-03-image-alt.jpg",
+        "alt": "Alternate synthetic fashion image used in the current case.",
+        "caption": "Current case image 02."
+      },
+      {
+        "src": "assets/cases/info-images/media/guess-vogue-full.png",
+        "alt": "Shared reference image for the Guess and Vogue media case.",
+        "caption": "Shared media reference image."
+      },
+      {
+        "src": "assets/cases/info-images/media/guess-extra-01.avif",
+        "alt": "Additional shared reference image for the media case.",
+        "caption": "Shared media example 01."
+      },
+      {
+        "src": "assets/cases/info-images/media/guess-extra-02.avif",
+        "alt": "Additional shared reference image for the media case.",
+        "caption": "Shared media example 02."
+      }
+    ],
+    "glitchTypeTitle": "Verification glitch.",
+    "glitchTypeText": "The image still performs truth without documenting a real photographic event.",
+    "why": "This glitch exposes how easily synthetic imagery can inherit the authority of photography, fashion publishing, and commercial desirability. The backlash around the Guess ads focused on unrealistic beauty standards, authenticity, and the displacement of human labor, while later Vogue coverage stressed that provenance and transparency become crucial as synthetic images become harder to detect by eye.",
+    "howToSee": "Verify the source before trusting the image. Ask: who made it, where was it published, is the subject real, and what exactly is being documented here: a garment, a body, a shoot, or only a simulation?"
+  },
+  "mediaPanel": {
+    "id": "media_panel",
+    "label": "media panel",
+    "detail": "Synthetic media image panel. Click to alternate between examples.",
+    "assetPaths": [
+      "assets/cases/media/case-03-image.jpg",
+      "assets/cases/media/case-03-image-alt.jpg"
+    ],
+    "displayMax": 220
+  },
+  "nodeSpecs": [
+    {
+      "id": "media_node_01",
+      "label": "node 01",
+      "detail": "",
+      "radius": 8,
+      "phaseOffset": 0.0,
+      "ringRadius": 86,
+      "verticalOffset": -22,
+      "depthOffset": 12
+    },
+    {
+      "id": "media_node_02",
+      "label": "node 02",
+      "detail": "",
+      "radius": 9,
+      "phaseOffset": 1.22,
+      "ringRadius": 102,
+      "verticalOffset": 18,
+      "depthOffset": -20
+    },
+    {
+      "id": "media_node_03",
+      "label": "node 03",
+      "detail": "",
+      "radius": 7,
+      "phaseOffset": 2.36,
+      "ringRadius": 78,
+      "verticalOffset": 34,
+      "depthOffset": 24
+    },
+    {
+      "id": "media_node_04",
+      "label": "node 04",
+      "detail": "",
+      "radius": 10,
+      "phaseOffset": 3.68,
+      "ringRadius": 110,
+      "verticalOffset": -8,
+      "depthOffset": -28
+    },
+    {
+      "id": "media_node_05",
+      "label": "node 05",
+      "detail": "",
+      "radius": 8,
+      "phaseOffset": 5.04,
+      "ringRadius": 92,
+      "verticalOffset": 8,
+      "depthOffset": 30
+    }
+  ]
+}

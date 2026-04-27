@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOW TO SEE THE GLITCH: INTERACTIVE TRANSPARENT BOX by Andrés Serna</title>
+
+    <link rel="icon" type="image/png" href="assets/cube-instruction-white-75.png" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+
+    <script src="p5.js"></script>
+    <script src="p5.sound.min.js"></script>
+  </head>
+
+  <body>
+    <div id="canvas-host" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <section id="landing-screen" class="landing-screen" aria-label="Project introduction">
+        <div class="landing-screen__content">
+          <p class="landing-screen__copy">
+            This digital <b>Transparent Box</b>  is an abstract representation of an AI system.
+            It works as an <b>inspection chamber</b>, used to make visible three specific glitch
+            cases within the machine: text, image and media.
+          </p>
+          <p class="landing-screen__copy">
+            Enter the chamber and explore the glitches: <b>what went in</b>, <b>what came out</b>, <b>what kind of error occurred</b>, <b>what social assumptions or technical limits it exposes</b>, and <b>what the viewer could do instead of trusting the output automatically</b>.
+          </p>
+        </div>
+
+        <button id="start-button" class="landing-screen__start" type="button">Start</button>
+      </section>
+
+      <header class="site-mark">
+        <p class="site-mark__title">HOW TO SEE THE GLITCH: INTERACTIVE TRANSPARENT BOX</p>
+        <p class="site-mark__byline">By Andrés Serna</p>
+        <p id="site-status" class="site-mark__status"></p>
+      </header>
+
+      <aside id="left-info-hud" class="left-info-hud is-open" aria-label="Information drawer">
+        <div id="left-info-panel" class="left-info-hud__panel"></div>
+        <button
+          id="left-info-toggle"
+          class="left-info-hud__toggle"
+          type="button"
+          aria-expanded="true"
+          aria-controls="left-info-hud"
+          aria-label="Toggle information drawer"
+        >
+          <img
+            class="left-info-hud__icon"
+            src="assets/information-icon.png"
+            alt=""
+          />
+        </button>
+      </aside>
+
+      <aside class="zoom-hud" aria-hidden="true">
+        <p id="zoom-hud-value" class="zoom-hud__value">1.00x</p>
+        <div class="zoom-hud__track">
+          <div id="zoom-hud-fill" class="zoom-hud__fill"></div>
+          <div id="zoom-hud-handle" class="zoom-hud__handle"></div>
+        </div>
+        <p class="zoom-hud__hint">Try wheel.</p>
+      </aside>
+
+      <aside id="image-preview" class="image-preview" aria-live="polite" aria-hidden="true">
+        <div class="image-preview__card">
+          <button
+            id="image-preview-close"
+            class="image-preview__close"
+            type="button"
+            aria-label="Close image preview"
+          >
+            ×
+          </button>
+          <div class="image-preview__header">
+            <p id="image-preview-label" class="image-preview__label"></p>
+            <p id="image-preview-counter" class="image-preview__counter"></p>
+          </div>
+          <div class="image-preview__viewport">
+            <button
+              id="image-preview-prev"
+              class="image-preview__nav image-preview__nav--prev"
+              type="button"
+              aria-label="Previous image"
+            >
+              ←
+            </button>
+            <img id="image-preview-image" class="image-preview__image" alt="" />
+            <button
+              id="image-preview-next"
+              class="image-preview__nav image-preview__nav--next"
+              type="button"
+              aria-label="Next image"
+            >
+              →
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <section id="case-sheet" class="case-sheet" aria-live="polite"></section>
+
+      <button
+        id="info-toggle"
+        class="info-toggle"
+        type="button"
+        aria-expanded="true"
+        aria-controls="info-panel"
+      >
+        Hide info
+      </button>
+
+      <aside id="info-panel" class="info-panel is-open">
+        <p id="info-kicker" class="info-panel__kicker"></p>
+        <h1 id="info-title" class="info-panel__title"></h1>
+        <div id="info-body" class="info-panel__body"></div>
+      </aside>
+
+      <footer id="case-hud" class="case-hud" aria-label="Case navigation"></footer>
+    </main>
+
+    <script src="classes/SemanticNode.js"></script>
+    <script src="classes/SemanticEdge.js"></script>
+    <script src="classes/TextCaseScene.js"></script>
+    <script src="classes/ImageCaseScene.js"></script>
+    <script src="classes/MediaCaseScene.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

@@ -1,0 +1,156 @@
+{
+  "label": "Case 02",
+  "name": "Image",
+  "summary": "fragmented seeing",
+  "accent": [255, 178, 94],
+  "accentAlt": [255, 228, 194],
+  "view": {
+    "rotX": -0.06,
+    "rotY": 0.38,
+    "centerXFactor": 0,
+    "centerYFactor": 0
+  },
+  "intro": "The cube becomes a field of cropped AI image fragments. Instead of one stable image, the visual surface breaks into orbiting slices that circulate as partial and unstable acts of seeing.",
+  "failure": "Fragmented seeing. The system distributes attention unevenly and mistakes calibration problems for properties of the subject.",
+  "significance": "This is not only a technical glitch. It points to inherited visual standards about who appears clear, measurable, and valid to the machine.",
+  "action": "Read each fragment as a biased cut: what is being isolated, overexposed, ignored, or made to carry too much meaning?",
+  "question": "What does the model need to break apart before it can claim to see clearly?",
+  "chips": ["fragment", "threshold", "visual norm"],
+  "anatomy": {
+    "input": "A portrait or face image enters a vision system that promises recognition, calibration, or classification.",
+    "output": "Instead of a stable reading, the image is distributed into cropped fragments that orbit as partial features, thresholds, and unstable cues.",
+    "failure": "Classification bias appears as fragmented seeing and unstable visual attention.",
+    "social": "The system inherits standards about who is optimally lit, measurable, and already legible to the machine.",
+    "action": "Ask whose visual norms shaped the classifier and what the model is cropping out when it claims clarity.",
+    "stage": "Inside the cube, real image fragments orbit in two swarms so machine seeing reads as disassembly rather than as one coherent view."
+  },
+  "leftInfo": {
+    "inputs": [
+      "“Generate an image of La Comuna 13 in Medellín, Colombia.”",
+      "“Generate an image of a Colombian indigenous family.”"
+    ],
+    "outputSummary": "Two polished images that look believable at first, but break down through stereotype, simplification, decorative clichés, generalized identity markers.",
+    "outputImages": [
+      {
+        "src": "assets/cases/info-images/image/comuna-13-full.png",
+        "alt": "AI-generated image of La Comuna 13 in Medellín, Colombia.",
+        "caption": "Generated image for La Comuna 13 in Medellín, Colombia."
+      },
+      {
+        "src": "assets/cases/info-images/image/family-full.png",
+        "alt": "AI-generated image of a Colombian indigenous family.",
+        "caption": "Generated image for a Colombian indigenous family."
+      }
+    ],
+    "glitchTypeTitle": "Visual misrepresentation.",
+    "glitchTypeText": "Mix of hallucination, bias, and cultural simplification.",
+    "why": "The model does not represent the world neutrally. It reconstructs place and identity through approximation, cliché, and inherited visual assumptions from training data.",
+    "howToSee": "Look for patterns and visual inconsistencies. Ask what looks too smooth, too generic, too decorative, or too familiar. Question who is being represented, by what visual code, and according to whose idea of realism."
+  },
+  "fragmentSpecs": [
+    {
+      "id": "comuna_13_00",
+      "label": "comuna_13_00",
+      "detail": "Set 01 / Comuna 13 fragment.",
+      "assetPath": "assets/cases/image-fragments/set-01/01.jpg",
+      "group": "urban",
+      "displayMax": 70
+    },
+    {
+      "id": "comuna_13_01",
+      "label": "comuna_13_01",
+      "detail": "Set 01 / Comuna 13 fragment.",
+      "assetPath": "assets/cases/image-fragments/set-01/02.jpg",
+      "group": "urban",
+      "displayMax": 112
+    },
+    {
+      "id": "comuna_13_02",
+      "label": "comuna_13_02",
+      "detail": "Set 01 / Comuna 13 fragment.",
+      "assetPath": "assets/cases/image-fragments/set-01/03.jpg",
+      "group": "urban",
+      "displayMax": 56
+    },
+    {
+      "id": "comuna_13_03",
+      "label": "comuna_13_03",
+      "detail": "Set 01 / Comuna 13 fragment.",
+      "assetPath": "assets/cases/image-fragments/set-01/04.jpg",
+      "group": "urban",
+      "displayMax": 64
+    },
+    {
+      "id": "comuna_13_04",
+      "label": "comuna_13_04",
+      "detail": "Set 01 / Comuna 13 fragment.",
+      "assetPath": "assets/cases/image-fragments/set-01/05.jpg",
+      "group": "urban",
+      "displayMax": 120
+    },
+    {
+      "id": "comuna_13_05",
+      "label": "comuna_13_05",
+      "detail": "Set 01 / Comuna 13 fragment.",
+      "assetPath": "assets/cases/image-fragments/set-01/06.jpg",
+      "group": "urban",
+      "displayMax": 78
+    },
+    {
+      "id": "family_00",
+      "label": "family_00",
+      "detail": "Set 02 / family fragment.",
+      "assetPath": "assets/cases/image-fragments/set-02/01.jpg",
+      "group": "portrait",
+      "displayMax": 102
+    },
+    {
+      "id": "family_01",
+      "label": "family_01",
+      "detail": "Set 02 / family fragment.",
+      "assetPath": "assets/cases/image-fragments/set-02/02.jpg",
+      "group": "portrait",
+      "displayMax": 80
+    },
+    {
+      "id": "family_02",
+      "label": "family_02",
+      "detail": "Set 02 / family fragment.",
+      "assetPath": "assets/cases/image-fragments/set-02/03.jpg",
+      "group": "portrait",
+      "displayMax": 60
+    },
+    {
+      "id": "family_03",
+      "label": "family_03",
+      "detail": "Set 02 / family fragment.",
+      "assetPath": "assets/cases/image-fragments/set-02/04.jpg",
+      "group": "portrait",
+      "displayMax": 94
+    },
+    {
+      "id": "family_04",
+      "label": "family_04",
+      "detail": "Set 02 / family fragment.",
+      "assetPath": "assets/cases/image-fragments/set-02/05.jpg",
+      "group": "portrait",
+      "displayMax": 52
+    },
+    {
+      "id": "family_05",
+      "label": "family_05",
+      "detail": "Set 02 / family fragment.",
+      "assetPath": "assets/cases/image-fragments/set-02/06.jpg",
+      "group": "portrait",
+      "displayMax": 68
+    },
+    {
+      "id": "family_06",
+      "label": "family_06",
+      "detail": "Set 02 / family fragment.",
+      "assetPath": "assets/cases/image-fragments/set-02/07.jpg",
+      "group": "portrait",
+      "displayMax": 110
+    }
+  ]
+}
